@@ -5,12 +5,13 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta
       name="description"
-      content="Practical Python Code Adventure is a puzzle-driven coding series inspired by Advent of Code, featuring weekly Python programming challenges and an ongoing narrative."
+      content="{% block description %}Practical Python Code Adventure is a puzzle-driven coding series inspired by Advent of Code, featuring weekly Python programming challenges and an ongoing narrative.{% endblock %}"
     />
-    <meta property="og:title" content="Practical Python Code Adventure" />
+    <meta property="og:site_name" content="Practical Python Code Adventure" />
+    <meta property="og:title" content="{{ self.page_title() }}" />
     <meta
       property="og:description"
-      content="Practical Python Code Adventure is a puzzle-driven coding series inspired by Advent of Code, featuring weekly Python programming challenges and an ongoing narrative."
+      content="{{ self.description() }}"
     />
     <!-- <meta property="og:image" content="{{ url_for('static', filename='img/social-preview.png', _external=True) }}" /> -->
     <meta property="og:type" content="website" />
@@ -22,11 +23,11 @@
     <meta name="twitter:card" content="summary" />
 
     <title>
-      Practical Python Code Adventure | Advent of Code Inspired Python Puzzles
+      {% block page_title %}{{ self.title()|trim }} | Practical Python Code Adventure{% endblock %}
     </title>
     <link
       rel="canonical"
-      href="https://adventure.practicalpython.org/{{ request.path }}"
+      href="https://adventure.practicalpython.org{{ request.path }}"
     />
     {%- for style in css_files %}
     <link

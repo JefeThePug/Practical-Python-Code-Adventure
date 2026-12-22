@@ -1,4 +1,7 @@
-{% extends "default.html" %} {% block title %} Challenge #{{ num }} {% endblock
+{% extends "default.html" %}
+{% block description %}Challenge #{{ num }} of the {{ year }} Practical Python Code Adventure, a two-part Python programming puzzle.{% endblock %}
+{% block page_title %}Challenge #{{ num }} ({{ year }}) | Practical Python Code Adventure{% endblock %}
+{% block title %} Challenge #{{ num }} {% endblock
 %} {% block main %} {% if error %}
 <dialog id="incorrect">
   <p>{{ error }}</p>

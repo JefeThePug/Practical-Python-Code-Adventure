@@ -1,4 +1,4 @@
-from flask import Blueprint, redirect, render_template, session, url_for
+from flask import Blueprint, abort, redirect, render_template, session, url_for
 
 from app.appctx import get_app
 from app.services import get_progress
@@ -21,6 +21,8 @@ def release(year: int):
     """Render the index page for a specific year with user progress and release number.
     Returns: Rendered index.html template.
     """
+    if not 2025 <= year <= get_app().config["CURRENT_YEAR"]:
+        abort(404)
     session["year"] = f"{year}"
     user = get_progress()
     return render_template(

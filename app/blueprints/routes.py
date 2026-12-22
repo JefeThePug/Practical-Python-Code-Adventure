@@ -131,6 +131,13 @@ def robots():
     return send_from_directory(static_dir, "robots.txt")
 
 
+@route_bp.route("/llms.txt")
+def llms():
+    static_dir = get_app().static_folder
+    assert static_dir is not None
+    return send_from_directory(static_dir, "llms.txt")
+
+
 @route_bp.route("/sitemap.xml")
 def sitemap():
     base_url = "https://adventure.practicalpython.org"
@@ -144,7 +151,6 @@ def sitemap():
 
     xml = ['<?xml version="1.0" encoding="UTF-8"?>']
     xml.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
-    xml.append(f"<url><loc>{base_url}/</loc></url>")
     for page in pages:
         xml.append(f"<url><loc>{base_url}/{page}</loc></url>")
     xml.append("</urlset>")

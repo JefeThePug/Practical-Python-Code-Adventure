@@ -1,6 +1,6 @@
 User-agent: *
-
 Disallow: /admin/
+Disallow: /api/
 Disallow: /pre-login
 Disallow: /login
 Disallow: /callback
