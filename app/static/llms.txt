@@ -1,0 +1,21 @@
+# Practical Python Code Adventure
+
+> A free, story-driven series of Python programming puzzles inspired by Advent of Code, made for the Practical Python Discord community.
+
+Each yearly event has ten weekly challenges, and each challenge has two parts. Solving Part 1 unlocks Part 2. Players download the puzzle input, write and run code on their own machine, and submit a text answer on the site. Anyone can play as a guest. Logging in with Discord saves progress across devices.
+
+Each year has its own page at `https://adventure.practicalpython.org/<year>`, starting with 2025.
+
+## Pages
+
+- [Current challenges](https://adventure.practicalpython.org/): redirects to the current year
+- [How to play](https://adventure.practicalpython.org/how_to): rules, puzzle inputs, solutions and progress
+- [Champions](https://adventure.practicalpython.org/champions): players who completed the challenges
+- [Gratitude](https://adventure.practicalpython.org/gratitude): credits and contributors
+- [Sponsors](https://adventure.practicalpython.org/sponsor): sponsorship tiers and current sponsors
+
+## Related
+
+- [Practical Python](https://practicalpython.org/): the community's main site
+- [Source code](https://github.com/JefeThePug/Practical-Python-Code-Adventure)
+- [Discord server](https://discord.gg/H2V9Fd2sfD): help and discussion
